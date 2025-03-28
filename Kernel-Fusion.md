@@ -1,6 +1,3 @@
-<html>
-<body>
-<!--StartFragment--><html><head></head><body><h1>Kernel Fusion</h1>
 <p>Kernel fusion is an advanced optimization technique that combines multiple GPU operations into a single kernel to reduce overhead and improve performance.</p>
 <h2>What is Kernel Fusion?</h2>
 <p>Kernel fusion combines multiple operations that would normally require separate kernel launches into a single kernel. This reduces:</p>
