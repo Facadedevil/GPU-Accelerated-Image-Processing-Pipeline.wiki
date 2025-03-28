@@ -58,8 +58,10 @@ The optimized pipeline achieves significant performance improvements. The most s
 1. Shared memory usage - reducing global memory access by up to 78.3%
 2. Kernel fusion - eliminating intermediate memory transfers for a 53.7% improvement
 3. Memory coalescing - increasing memory bandwidth utilization by 42.1%
-![performance_graph](https://github.com/user-attachments/assets/dc146497-301e-4572-81c4-f845cbc2d9c3)
+![performance_comparison png](https://github.com/user-attachments/assets/47dbee19-a68a-4bdf-96cc-be428dccf41b)
 
 ## Getting Started
+
+
 
 Check out the [[Installation Guide](https://claude.ai/chat/Installation-Guide)](Installation-Guide) and [[Quick Start Tutorial](https://claude.ai/chat/Quick-Start-Tutorial)](Quick-Start-Tutorial) to begin using the pipeline.
